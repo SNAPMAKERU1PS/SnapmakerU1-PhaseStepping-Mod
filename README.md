@@ -45,7 +45,7 @@ Note: Do not worry if Klipper reports lower suggested accelerations (e.g. around
 
 Credits & Disclaimer
 
-• Extended Firmware Base: Huge thanks to @paxx12 for the Snapmaker U1 Extended Firmware and native hook architecture.
+• Extended Firmware Base: Huge thanks to paxx12 for the Snapmaker U1 Extended Firmware and native hook architecture.
 • PHASE STEPPING & MCU Modules: Native Snapmaker U1 Klipper phase-stepping implementation adapted for the extended firmware environment.
 • Disclaimer: Use this add-on at your own risk. This software is provided "as is", without warranty of any kind. The author cannot be held responsible for any hardware, software, or warranty-related damage resulting from its installation or use. Always supervise your printer during initial calibration moves.
 
@@ -92,6 +92,6 @@ Remarque : ne vous inquiétez pas si Klipper affiche des accélérations recomma
 
 Crédits & Avertissement
 
-• Firmware étendu : Un grand merci à @paxx12 pour le firmware étendu Snapmaker U1 et son architecture de hooks natifs.
+• Firmware étendu : Un grand merci à paxx12 pour le firmware étendu Snapmaker U1 et son architecture de hooks natifs.
 • Modules PHASE STEPPING : Implémentation native du Phase Stepping Klipper pour Snapmaker U1 adaptée à l'environnement du firmware étendu.
 • Avertissement : Utilisez cet add-on à vos propres risques. Ce logiciel est fourni « en l'état », sans aucune garantie. L'auteur ne pourra en aucun cas être tenu responsable des éventuels dommages matériels, logiciels ou liés à la garantie résultant de son installation ou de son utilisation. Surveillez toujours votre imprimante lors des mouvements de calibration.

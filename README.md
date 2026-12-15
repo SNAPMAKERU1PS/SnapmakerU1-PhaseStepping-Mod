@@ -7,7 +7,7 @@ English Version
 
 Overview
 
-This add-on dramatically reduces X/Y axis movement and stepper motor noise on a Snapmaker U1 running @paxx12 Extended Firmware (2.1.2+), by adding PHASE STEPPING resonance compensation along with an optimized, silent dynamic TMC2240 driver profile (SET_TMC_FIELDS) specifically calibrated for the U1 X and Y motors.
+This add-on dramatically reduces X/Y axis movement and stepper motor noise on a Snapmaker U1 running paxx12 Extended Firmware (2.1.2+), by adding PHASE STEPPING resonance compensation along with an optimized, silent dynamic TMC2240 driver profile (SET_TMC_FIELDS) specifically calibrated for the U1 X and Y motors.
 
 Key Benefits
 
@@ -54,7 +54,7 @@ Version Française
 
 Présentation
 
-Cet add-on permet de réduire fortement le bruit des moteurs et des déplacements des axes X et Y sur une Snapmaker U1 équipée du firmware étendu @paxx12 (2.1.2+), grâce à l'ajout de la compensation PHASE STEPPING accompagnée d'un profil dynamique optimisé et silencieux des pilotes moteurs TMC2240 (SET_TMC_FIELDS) spécifiquement calibré pour les moteurs X et Y de la U1.
+Cet add-on permet de réduire fortement le bruit des moteurs et des déplacements des axes X et Y sur une Snapmaker U1 équipée du firmware étendu paxx12 (2.1.2+), grâce à l'ajout de la compensation PHASE STEPPING accompagnée d'un profil dynamique optimisé et silencieux des pilotes moteurs TMC2240 (SET_TMC_FIELDS) spécifiquement calibré pour les moteurs X et Y de la U1.
 
 Avantages principaux
 

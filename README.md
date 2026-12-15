@@ -15,11 +15,11 @@ Key Benefits
 • Optimized Dynamic TMC2240 Profile: Pairs PHASE STEPPING with a custom automatic TMC2240 register switch — keeping high-sensitivity settings during homing (G28) so sensorless endstop detection remains reliable (TOFF=3 TBL=2 HSTRT=5 HEND=2 TPFD=4 SLOPE_CONTROL=0), then automatically switching to a smooth, silent chopper profile for printing (TOFF=5 TBL=1 HSTRT=7 HEND=8 TPFD=2).
 • Driver Slope Control (SLOPE_CONTROL=2): Moderates the switching slew rate of the TMC2240's internal MOSFETs during printing, reducing electromagnetic interference (EMI), smoothing micro-vibrations, and potentially lowering X and Y stepper driver operating temperatures.
 • 1-Click Windows Installation: Installs via SSH/SCP without reflashing a full .bin image or wiping your existing printer settings, Wi-Fi, camera, or toolhead offsets.
-• Cold-Boot Persistent & Idempotent: Uses @paxx12's native /etc/hooks/klipper.d/ hook system so PHASE STEPPING mounts automatically before Klipper starts on every power-on.
+• Cold-Boot Persistent & Idempotent: Uses paxx12's native /etc/hooks/klipper.d/ hook system so PHASE STEPPING mounts automatically before Klipper starts on every power-on.
 
 Prerequisites
 
-1. A Snapmaker U1 running @paxx12 Extended Firmware with SSH enabled.
+1. A Snapmaker U1 running paxx12 Extended Firmware with SSH enabled.
 2. Your printer's IP address and root password (default password is "snapmaker" if you haven't changed it).
 
 Quick Installation (5 Steps)
@@ -45,9 +45,13 @@ Note: Do not worry if Klipper reports lower suggested accelerations (e.g. around
 
 Credits & Disclaimer
 
-• Extended Firmware Base: Huge thanks to paxx12 for the Snapmaker U1 Extended Firmware and native hook architecture.
+• Extended Firmware Base: Huge thanks to paxx12 for the Snapmaker U1 Extended Firmware.
 • PHASE STEPPING & MCU Modules: Native Snapmaker U1 Klipper phase-stepping implementation adapted for the extended firmware environment.
-• Disclaimer: Use this add-on at your own risk. This software is provided "as is", without warranty of any kind. The author cannot be held responsible for any hardware, software, or warranty-related damage resulting from its installation or use. Always supervise your printer during initial calibration moves.
+• Disclaimer:
+	• Use this add-on at your own risk.
+	• This software is provided "as is", without warranty of any kind.
+	• The author cannot be held responsible for any hardware, software, or warranty-related damage resulting from its installation or use.
+	• Always supervise your printer during initial calibration moves.
 
 Version Française
 
@@ -62,11 +66,11 @@ Avantages principaux
 • Profil dynamique optimisé TMC2240 : Complète le PHASE STEPPING par un réglage automatique personnalisé des pilotes moteurs — conserve un mode haute sensibilité pendant le homing (G28) pour garantir une détection fiable des butées sans capteur (TOFF=3 TBL=2 HSTRT=5 HEND=2 TPFD=4 SLOPE_CONTROL=0), puis bascule automatiquement vers un profil de courant adouci et silencieux pour toute la durée de l'impression (TOFF=5 TBL=1 HSTRT=7 HEND=8 TPFD=2).
 • Contrôle de pente des pilotes (SLOPE_CONTROL=2) : Adoucit la vitesse de commutation des transistors MOSFET internes des puces TMC2240 pendant l'impression, ce qui limite les parasites électromagnétiques (EMI), réduit les micro-vibrations et permet potentiellement d'abaisser la température de fonctionnement des drivers X et Y.
 • Installation en 1 clic sous Windows : Déploiement automatique par SSH/SCP sans reflasher de firmware .bin complet ni perdre vos réglages réseau, caméra ou décalages de buses.
-• 100 % persistant au redémarrage à froid : Utilise le système natif de hooks @paxx12 (/etc/hooks/klipper.d/) pour monter automatiquement les modules avant le démarrage de Klipper à chaque allumage.
+• 100 % persistant au redémarrage à froid : Utilise le système natif de hooks paxx12 (/etc/hooks/klipper.d/) pour monter automatiquement les modules avant le démarrage de Klipper à chaque allumage.
 
 Prérequis
 
-1. Une Snapmaker U1 équipée du firmware étendu @paxx12 avec l'accès SSH activé.
+1. Une Snapmaker U1 équipée du firmware étendu paxx12 avec l'accès SSH activé.
 2. L'adresse IP de l'imprimante et le mot de passe root (par défaut "snapmaker" si vous ne l'avez pas modifié).
 
 Installation rapide (en 5 étapes)
@@ -92,6 +96,10 @@ Remarque : ne vous inquiétez pas si Klipper affiche des accélérations recomma
 
 Crédits & Avertissement
 
-• Firmware étendu : Un grand merci à paxx12 pour le firmware étendu Snapmaker U1 et son architecture de hooks natifs.
+• Firmware étendu : Un grand merci à paxx12 pour le firmware étendu Snapmaker U1.
 • Modules PHASE STEPPING : Implémentation native du Phase Stepping Klipper pour Snapmaker U1 adaptée à l'environnement du firmware étendu.
-• Avertissement : Utilisez cet add-on à vos propres risques. Ce logiciel est fourni « en l'état », sans aucune garantie. L'auteur ne pourra en aucun cas être tenu responsable des éventuels dommages matériels, logiciels ou liés à la garantie résultant de son installation ou de son utilisation. Surveillez toujours votre imprimante lors des mouvements de calibration.
+• Avertissement :
+	• Utilisez cet add-on à vos propres risques.
+	• Ce logiciel est fourni « en l'état », sans aucune garantie.
+	• L'auteur ne pourra en aucun cas être tenu responsable des éventuels dommages matériels, logiciels ou liés à la garantie résultant de son installation ou de son utilisation.
+	• Surveillez toujours votre imprimante lors des mouvements de calibration.

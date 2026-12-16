@@ -9,7 +9,7 @@
 > **📢 Note regarding Snapmaker Official Firmware V2.2.0+:**
 > Snapmaker has just released official firmware **V2.2.0** which introduces native Phase Stepping and TMC2240 optimizations on stock firmware. **This add-on is specifically designed for users running `paxx12` Extended Firmware (`2.1.2+`)** who want to enjoy the exact same **PHASE STEPPING** and **silent TMC2240 profile** right now without losing `paxx12`'s extended features (WebRTC camera, custom hooks, extended Moonraker/Klipper tweaks)!
 >
-> 🧩 **3-Minute Live Audio & VFA Test Model (`OFF` → `ON`):** [Download on MakerWorld](https://makerworld.com)
+> 🧩 **3-Minute Live Audio & VFA Test Model (`OFF` → `ON`):** [Download on MakerWorld](https://makerworld.com/fr/models/3825135-snapmaker-u1-mod-phase-stepping-audio-test#profileId-4415257)
 
 ### Overview
 This add-on **dramatically reduces X/Y axis movement and stepper motor noise** on a **Snapmaker U1** running **paxx12 Extended Firmware (`2.1.2+`)**, by adding **PHASE STEPPING** resonance compensation along with **an optimized, silent dynamic TMC2240 driver profile (`SET_TMC_FIELDS`)** specifically calibrated for the U1 X and Y motors.
@@ -78,7 +78,7 @@ You should see **`enabled=1`**, **`table_loaded=1`**, **`table_verified=1`**, an
 > **📢 Note concernant le firmware officiel Snapmaker V2.2.0+ :**
 > Snapmaker vient de publier le firmware officiel **V2.2.0** intégrant le Phase Stepping et les optimisations TMC2240 sur le firmware d'origine. **Cet add-on est spécialement conçu pour les utilisateurs du firmware étendu `paxx12` (`2.1.2+`)** qui souhaitent profiter dès maintenant du **PHASE STEPPING** et du **profil silencieux TMC2240** sans perdre les ajouts spécifiques de `paxx12` (caméra WebRTC, hooks personnalisés, améliorations Moonraker/Klipper) !
 >
-> 🧩 **Pièce de test Audio & VFA en direct de 3 minutes (`OFF` → `ON`) :** [Télécharger sur MakerWorld](https://makerworld.com)
+> 🧩 **Pièce de test Audio & VFA en direct de 3 minutes (`OFF` → `ON`) :** [Télécharger sur MakerWorld](https://makerworld.com/fr/models/3825135-snapmaker-u1-mod-phase-stepping-audio-test#profileId-4415257)
 
 ### Présentation
 Cet add-on permet de **réduire fortement le bruit des moteurs et des déplacements des axes X et Y** sur une **Snapmaker U1** équipée du **firmware étendu paxx12 (`2.1.2+`)**, grâce à l'ajout de la compensation **PHASE STEPPING** accompagnée d'**un profil dynamique optimisé et silencieux des pilotes moteurs TMC2240 (`SET_TMC_FIELDS`)** spécifiquement calibré pour les moteurs X et Y de la U1.

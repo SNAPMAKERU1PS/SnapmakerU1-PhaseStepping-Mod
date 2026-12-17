@@ -11,6 +11,10 @@
 > Snapmaker has just released official firmware **V2.2.0** which introduces native Phase Stepping and TMC2240 optimizations on stock firmware. **This add-on is specifically designed for users running `paxx12` Extended Firmware (`up to 2.1.2`)** who want to enjoy the exact same **PHASE STEPPING** and **silent TMC2240 profile** right now without losing `paxx12`'s extended features (WebRTC camera, custom hooks, extended Moonraker/Klipper tweaks)!
 >
 > 🧩 **3-Minute Live Audio & VFA Test Model (`OFF` → `ON`):** [Download on MakerWorld](https://makerworld.com/fr/models/3825135-snapmaker-u1-mod-phase-stepping-audio-test#profileId-4415257)
+>
+> **🆕 What's New in v1.1.0:**
+> * **1-Password Windows Install & SSH Auto-Fix:** Streamed `tar | ssh` transfer (you only enter your `root` password **once**) with automatic `ssh-keygen -R` host-key cleanup to prevent SSH connection blocks.
+> * **Unlocked Phase Stepping Laboratory Calibration:** Expands calibration range to `300 mm/s` / `750 Hz`, doubles travel distance (`200 mm`), unlocks 100% correction amplitude (`31.75`), and enables 4-harmonic / 4-pass (`PER_DIRECTION`) calibration automatically.
 
 ### Overview
 This add-on **dramatically reduces X/Y axis movement and stepper motor noise** on a **Snapmaker U1** running **paxx12 Extended Firmware (`up to 2.1.2`)**, by adding **PHASE STEPPING** resonance compensation along with **an optimized, silent dynamic TMC2240 driver profile (`SET_TMC_FIELDS`)** specifically calibrated for the U1 X and Y motors.
@@ -37,7 +41,7 @@ This add-on **dramatically reduces X/Y axis movement and stepper motor noise** o
 
 &nbsp;
 
-**2.** Double-click **`Installer_PhaseStepping.bat`** and enter your printer's IP address. It will then ask for your `root` password **twice** (reminder: default is **`"snapmaker"`** if unchanged) — **it is completely normal that nothing appears on screen while you type your password**, just type it and press **Enter** each time, then wait for Klipper to restart.
+**2.** Double-click **`Installer_PhaseStepping.bat`** and enter your printer's IP address. It will then ask for your `root` password **once** (reminder: default is **`"snapmaker"`** if unchanged) — **it is completely normal that nothing appears on screen while you type your password**, just type it and press **Enter** each time, then wait for Klipper to restart.
 
 &nbsp;
 
@@ -82,6 +86,10 @@ You should see **`enabled=1`**, **`table_loaded=1`**, **`table_verified=1`**, an
 > Snapmaker vient de publier le firmware officiel **V2.2.0** intégrant le Phase Stepping et les optimisations TMC2240 sur le firmware d'origine. **Cet add-on est spécialement conçu pour les utilisateurs du firmware étendu `paxx12` (`jusqu'à 2.1.2`)** qui souhaitent profiter dès maintenant du **PHASE STEPPING** et du **profil silencieux TMC2240** sans perdre les ajouts spécifiques de `paxx12` (caméra WebRTC, hooks personnalisés, améliorations Moonraker/Klipper) !
 >
 > 🧩 **Pièce de test Audio & VFA en direct de 3 minutes (`OFF` → `ON`) :** [Télécharger sur MakerWorld](https://makerworld.com/fr/models/3825135-snapmaker-u1-mod-phase-stepping-audio-test#profileId-4415257)
+>
+> **🆕 Nouveautés de la version v1.1.0 :**
+> * **Installation Windows en 1 seul mot de passe & anti-blocage SSH :** Envoi direct en flux `tar | ssh` (vous ne tapez le mot de passe `root` qu'**une seule fois**) avec nettoyage automatique de la clé SSH (`ssh-keygen -R`) pour éviter tout blocage de connexion.
+> * **Calibration Phase Stepping « Mode Laboratoire » débridée :** Étend la mesure jusqu'à `300 mm/s` et `750 Hz`, double la course (`200 mm`), libère 100 % de l'amplitude de correction (`31.75`) et active automatiquement la calibration sur 4 harmoniques / 4 passes (`PER_DIRECTION`).
 
 ### Présentation
 Cet add-on permet de **réduire fortement le bruit des moteurs et des déplacements des axes X et Y** sur une **Snapmaker U1** équipée du **firmware étendu paxx12 (`jusqu'à 2.1.2`)**, grâce à l'ajout de la compensation **PHASE STEPPING** accompagnée d'**un profil dynamique optimisé et silencieux des pilotes moteurs TMC2240 (`SET_TMC_FIELDS`)** spécifiquement calibré pour les moteurs X et Y de la U1.
@@ -108,7 +116,7 @@ Cet add-on permet de **réduire fortement le bruit des moteurs et des déplaceme
 
 &nbsp;
 
-**2.** Double-cliquez sur **`Installer_PhaseStepping.bat`** et indiquez l'adresse IP de votre imprimante. Le script vous demandera ensuite votre mot de passe `root` **2 fois de suite** (pour rappel, **`"snapmaker"`** par défaut si vous ne l'avez pas modifié) — **il est tout à fait normal que rien ne s'affiche à l'écran lorsque vous tapez votre mot de passe**, tapez-le simplement et validez avec **Entrée** à chaque fois, puis attendez le redémarrage automatique de Klipper.
+**2.** Double-cliquez sur **`Installer_PhaseStepping.bat`** et indiquez l'adresse IP de votre imprimante. Le script vous demandera ensuite votre mot de passe `root` **une seule fois** (pour rappel, **`"snapmaker"`** par défaut si vous ne l'avez pas modifié) — **il est tout à fait normal que rien ne s'affiche à l'écran lorsque vous tapez votre mot de passe**, tapez-le simplement et validez avec **Entrée** à chaque fois, puis attendez le redémarrage automatique de Klipper.
 
 &nbsp;
 

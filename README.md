@@ -6,7 +6,7 @@
 ---
 
 ## English Version
-
+> **🆕 Running Firmware V2.2.0+ (Official Stock or `paxx12` V2.2.0+)?** Use the dedicated unlocked calibration mod instead: **[SnapmakerU1-Unlocked-PhaseStepping-Calibration](https://github.com)**.
 > **📢 Note regarding Snapmaker Official Firmware V2.2.0+:**
 > Snapmaker has just released official firmware **V2.2.0** which introduces native Phase Stepping and TMC2240 optimizations on stock firmware. **This add-on is specifically designed for users running `paxx12` Extended Firmware (`up to 2.1.2`)** who want to enjoy the exact same **PHASE STEPPING** and **silent TMC2240 profile** right now without losing `paxx12`'s extended features (WebRTC camera, custom hooks, extended Moonraker/Klipper tweaks)!
 >
@@ -82,6 +82,7 @@ You should see **`enabled=1`**, **`table_loaded=1`**, **`table_verified=1`**, an
 
 ## Version Française
 
+> **🆕 Vous êtes déjà sur le firmware V2.2.0+ (Officiel ou `paxx12` V2.2.0+) ?** Utilisez plutôt le mod dédié au débridage de la calibration : **[SnapmakerU1-Unlocked-PhaseStepping-Calibration](https://github.com)**.
 > **📢 Note concernant le firmware officiel Snapmaker V2.2.0+ :**
 > Snapmaker vient de publier le firmware officiel **V2.2.0** intégrant le Phase Stepping et les optimisations TMC2240 sur le firmware d'origine. **Cet add-on est spécialement conçu pour les utilisateurs du firmware étendu `paxx12` (`jusqu'à 2.1.2`)** qui souhaitent profiter dès maintenant du **PHASE STEPPING** et du **profil silencieux TMC2240** sans perdre les ajouts spécifiques de `paxx12` (caméra WebRTC, hooks personnalisés, améliorations Moonraker/Klipper) !
 >

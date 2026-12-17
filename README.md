@@ -27,6 +27,8 @@ This add-on **dramatically reduces X/Y axis movement and stepper motor noise** o
 
 ### Quick Installation (5 Steps)
 
+* **macOS / Linux Users:** Download **`SnapmakerU1-PhaseStepping-Mod-mac.zip`** from the **[Releases](../../releases)** page, extract it, and double-click **`Installer_PhaseStepping.command`** (or run `./Installer_PhaseStepping.command` in Terminal). You will only need to type your `root` password (`"snapmaker"`) **once**. *(See `README-mac.md` for details).*
+
 **1.** Download the latest release ZIP archive from the **[Releases](../../releases)** page and extract the 3 files into a folder on your Windows PC:
 * `Installer_PhaseStepping.bat`
 * `install_ps.sh`
@@ -62,7 +64,7 @@ You should see **`enabled=1`**, **`table_loaded=1`**, **`table_verified=1`**, an
 
 ### Credits & Disclaimer
 * **Extended Firmware Base:** Huge thanks to **[paxx12](https://github.com)** for the Snapmaker U1 Extended Firmware.
-
+* **macOS & Linux Port:** Huge thanks to **[iamutkarshtiwari](https://github.com)** for contributing the macOS/Linux installer (`Installer_PhaseStepping.command`).
 * **PHASE STEPPING & MCU Modules:** Native Snapmaker U1 Klipper phase-stepping implementation adapted for the extended firmware environment.
 
 * **Disclaimer:**
@@ -95,6 +97,8 @@ Cet add-on permet de **réduire fortement le bruit des moteurs et des déplaceme
 2. L'**adresse IP** de l'imprimante et le **mot de passe `root`** (par défaut **`"snapmaker"`** si vous ne l'avez pas modifié).
 
 ### Installation rapide (en 5 étapes)
+
+* **Utilisateurs macOS / Linux :** Téléchargez **`SnapmakerU1-PhaseStepping-Mod-mac.zip`** depuis la page **[Releases](../../releases)**, décompressez-le et double-cliquez sur **`Installer_PhaseStepping.command`** (ou lancez `./Installer_PhaseStepping.command` dans le Terminal). Vous n'aurez à taper votre mot de passe `root` (`"snapmaker"`) qu'**une seule fois**. *(Voir `README-mac.md` pour plus de détails).*
 
 **1.** Téléchargez l'archive ZIP complète depuis la page **[Releases](../../releases)** et extrayez les 3 fichiers dans un dossier sur votre PC Windows :
 * `Installer_PhaseStepping.bat`
@@ -131,7 +135,7 @@ Vous devez voir apparaître **`enabled=1`**, **`table_loaded=1`**, **`table_veri
 
 ### Crédits & Avertissement
 * **Firmware étendu :** Un grand merci à **[paxx12](https://github.com)** pour le firmware étendu Snapmaker U1.
-
+* **Portage macOS & Linux :** Un grand merci à **[iamutkarshtiwari](https://github.com)** pour sa contribution de l'installateur macOS/Linux (`Installer_PhaseStepping.command`).
 * **Modules PHASE STEPPING :** Implémentation native du Phase Stepping Klipper pour Snapmaker U1 adaptée à l'environnement du firmware étendu.
 
 * **Avertissement :**

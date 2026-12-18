@@ -69,6 +69,15 @@ You should see **`enabled=1`**, **`table_loaded=1`**, **`table_verified=1`**, an
 
 *Note: Do not worry if Klipper reports lower suggested accelerations (e.g. around `3500–4500 mm/s²` with `MZV`) — this is normal with the silent TMC2240 settings and **you do not need to change anything in your slicer**.*
 
+### Optional Bonus: Add the `RESULTAT_PHASE_STEPPING` Button in Fluidd (Windows & macOS)
+> **⚠️ Prerequisite:** This button works **only** if you have already installed the main Phase Stepping mod above and completed a calibration (`paxx12 <= 2.1.2` does not include Phase Stepping natively).
+
+1. Download the add-on for your system from the **[Releases](../../releases)** page:
+   - **Windows:** **`Installer_Bouton_Resultat_PhaseStepping_2.1.2.bat`**
+   - **macOS:** **`Installer_Bouton_Resultat_PhaseStepping_2.1.2_Mac.zip`** *(extract it and double-click **`Installer_Bouton_Resultat_PhaseStepping_2.1.2.command`**)*
+2. Enter your printer's IP address and `root` password (`"snapmaker"`).
+3. Refresh **Fluidd (`F5` / `Cmd+R`)** and click the **`RESULTAT_PHASE_STEPPING`** button to check your active X and Y calibration tables and measurements in 1 click.
+
 ### Credits & Disclaimer
 * **Extended Firmware Base:** Huge thanks to **[paxx12](https://github.com)** for the Snapmaker U1 Extended Firmware.
 * **macOS & Linux Port:** Huge thanks to **[iamutkarshtiwari](https://github.com)** for contributing the macOS/Linux installer (`Installer_PhaseStepping.command`).
@@ -146,6 +155,15 @@ Vous devez voir apparaître **`enabled=1`**, **`table_loaded=1`**, **`table_veri
 > **`SHAPER_CALIBRATE`**
 
 *Remarque : ne vous inquiétez pas si Klipper affiche des accélérations recommandées moins élevées qu'avant (autour de `3500–4500 mm/s²` en `MZV`) — c'est tout à fait normal avec les réglages silencieux TMC2240 et **vous n'avez rien besoin de modifier dans votre trancheur (slicer)**.*
+
+### Bonus (Optionnel) : Ajouter le bouton `RESULTAT_PHASE_STEPPING` dans Fluidd (Windows & macOS)
+> **⚠️ Prérequis obligatoire :** Ce bouton fonctionne **uniquement** si vous avez déjà installé le mod principal Phase Stepping ci-dessus et effectué une première calibration (le firmware `paxx12 <= 2.1.2` n'intègre pas le Phase Stepping d'origine).
+
+1. Téléchargez l'add-on correspondant à votre système depuis la page **[Releases](../../releases)** :
+   - **Windows :** **`Installer_Bouton_Resultat_PhaseStepping_2.1.2.bat`**
+   - **macOS :** **`Installer_Bouton_Resultat_PhaseStepping_2.1.2_Mac.zip`** *(décompressez-le puis double-cliquez sur **`Installer_Bouton_Resultat_PhaseStepping_2.1.2.command`**)*
+2. Saisissez l'adresse IP de votre imprimante et votre mot de passe `root` (`"snapmaker"`).
+3. Actualisez **Fluidd (`F5` / `Cmd+R`)** et cliquez sur le bouton **`RESULTAT_PHASE_STEPPING`** pour vérifier en 1 clic vos tables et mesures de calibration sur X et Y.
 
 ### Crédits & Avertissement
 * **Firmware étendu :** Un grand merci à **[paxx12](https://github.com)** pour le firmware étendu Snapmaker U1.

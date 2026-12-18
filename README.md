@@ -16,6 +16,7 @@
 > **🆕 What's New in v1.1.0:**
 > * **1-Password Windows Install & SSH Auto-Fix:** Streamed `tar | ssh` transfer (you only enter your `root` password **once**) with automatic `ssh-keygen -R` host-key cleanup to prevent SSH connection blocks.
 > * **Unlocked Phase Stepping Laboratory Calibration:** Expands calibration range to `300 mm/s` / `750 Hz`, doubles travel distance (`200 mm`), unlocks 100% correction amplitude (`31.75`), and enables 4-harmonic / 4-pass (`PER_DIRECTION`) calibration automatically.
+> * **Optional Fluidd Diagnostic Button (`Installer_Bouton_Resultat_PhaseStepping_2.1.2.bat`):** Standalone 1-click Windows add-on that adds the **`RESULTAT_PHASE_STEPPING`** button in Fluidd to verify active X/Y calibration tables and measurements *(requires the main mod above to be installed first)*.
 
 ### Overview
 This add-on **dramatically reduces X/Y axis movement and stepper motor noise** on a **Snapmaker U1** running **paxx12 Extended Firmware (`up to 2.1.2`)**, by adding **PHASE STEPPING** resonance compensation along with **an optimized, silent dynamic TMC2240 driver profile (`SET_TMC_FIELDS`)** specifically calibrated for the U1 X and Y motors.
@@ -93,6 +94,7 @@ You should see **`enabled=1`**, **`table_loaded=1`**, **`table_verified=1`**, an
 > **🆕 Nouveautés de la version v1.1.0 :**
 > * **Installation Windows en 1 seul mot de passe & anti-blocage SSH :** Envoi direct en flux `tar | ssh` (vous ne tapez le mot de passe `root` qu'**une seule fois**) avec nettoyage automatique de la clé SSH (`ssh-keygen -R`) pour éviter tout blocage de connexion.
 > * **Calibration Phase Stepping « Mode Laboratoire » débridée :** Étend la mesure jusqu'à `300 mm/s` et `750 Hz`, double la course (`200 mm`), libère 100 % de l'amplitude de correction (`31.75`) et active automatiquement la calibration sur 4 harmoniques / 4 passes (`PER_DIRECTION`).
+> * **Bouton de diagnostic optionnel dans Fluidd (`Installer_Bouton_Resultat_PhaseStepping_2.1.2.bat`) :** Add-on Windows autonome en 1 clic qui ajoute le bouton **`RESULTAT_PHASE_STEPPING`** dans Fluidd pour vérifier l'activation et les mesures sur X et Y *(nécessite d'avoir installé le mod principal ci-dessus au préalable)*.
 
 ### Présentation
 Cet add-on permet de **réduire fortement le bruit des moteurs et des déplacements des axes X et Y** sur une **Snapmaker U1** équipée du **firmware étendu paxx12 (`jusqu'à 2.1.2`)**, grâce à l'ajout de la compensation **PHASE STEPPING** accompagnée d'**un profil dynamique optimisé et silencieux des pilotes moteurs TMC2240 (`SET_TMC_FIELDS`)** spécifiquement calibré pour les moteurs X et Y de la U1.
